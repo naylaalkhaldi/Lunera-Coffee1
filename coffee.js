@@ -15,3 +15,15 @@ add.forEach(e => {
 });
 
 
+function showMore() {
+  var text = document.getElementById("moreText");
+  var btn = document.getElementById("btn");
+
+  if (text.style.display === "none") {
+    text.style.display = "block";
+    btn.innerHTML = "Show Less";
+  } else {
+    text.style.display = "none";
+    btn.innerHTML = "Learn More";
+  }
+}

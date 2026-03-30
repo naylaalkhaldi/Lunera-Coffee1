@@ -71,12 +71,12 @@ header a:hover {
     color:rgb(110, 101, 101);
 }
 .sec1 div:nth-child(1) h1{
-    font-size: 5em;
+    font-size: 3em;
 }
 
 .sec1 div:nth-child(1) h3{
-    font-size: 1.8rem;
-    text-align: justify;
+    font-size: 1rem;
+    text-align: center;
     font-weight:700;
     margin-bottom: 15px; ;
 }
@@ -92,7 +92,7 @@ header a:hover {
     border: 1.5px solid rgb(106, 83, 83);
     border-radius: 20px;
     background-color: transparent;
-    color: rgb(153, 150, 150);
+    color: rgb(91, 88, 88);
     font-weight: bold;
     cursor: pointer;
     transition: all 0.2s;
@@ -228,9 +228,7 @@ header a:hover {
     padding: 20px 0;
     text-align: justify;
 }
-.more-text{
-    display: none;
-}
+
 
 .sec4{
     display: flex;
